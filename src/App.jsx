@@ -33,10 +33,10 @@ function App() {
       <section className="hero">
         <p className="hero__badge">Simple letter tool</p>
 
-        <h1 className="hero__title">Parking Ticket Letter Generator</h1>
+        <h1 className="hero__title">Fight Your Parking Ticket</h1>
 
         <p className="hero__subtitle">
-          Create a simple dispute letter in a few minutes.
+          Generate a letter and learn how to challenge your ticket properly.
         </p>
 
         <div className="card">
